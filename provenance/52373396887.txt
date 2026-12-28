@@ -1,0 +1,11 @@
+timestamp:   2026-12-28T19:55:57Z
+run:         52373396887
+run_url:     https://github.com/the-wondersmith/apt/actions/runs/52373396887
+dispatcher:  the-wondersmith
+event:       repository_dispatch
+source_repo: the-wondersmith/containers
+source_tag:  v6.2.1-3
+active_fpr:  A0D03FFB7A0B22011A4839A4495EB668B6530045
+assets:
+  fdad5526040d603f09f7cde51ea7d68a18af63b0be2c917420a2b1ec5d0249c7  site/pool/main/p/podman/podman_6.2.1-3_amd64.deb
+  784b80e102d884992feab5ac7db3e0c8dc286885ec983d4162cee66d3beda326  site/pool/main/p/podman/podman_6.2.1-3_arm64.deb
